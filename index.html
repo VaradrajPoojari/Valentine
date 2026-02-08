@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Be My Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="float-heart h1"></div>
+      <div class="float-heart h2"></div>
+      <div class="float-heart h3"></div>
+      <div class="float-heart h4"></div>
+      <div class="float-heart h5"></div>
+
+      <section class="card" aria-live="polite">
+        <p class="tiny">a tiny question with big feelings</p>
+        <h1>Will you be my Valentine?</h1>
+        <p class="subtitle">I brought snacks, playlists, and the biggest smile.</p>
+
+        <div class="button-zone" id="buttonZone">
+          <button class="btn yes" id="yesBtn">Yes, of course!</button>
+          <button class="btn no" id="noBtn" aria-label="No">No</button>
+        </div>
+
+        <p class="hint">Hint: the right answer is already blushing.</p>
+      </section>
+
+      <section class="love-note" id="loveNote" aria-hidden="true">
+        <div class="note-card">
+          <p class="note-title">Yay! It's a date!</p>
+          <p class="note-text">
+            You just made my heart do a happy spin.
+            I promise sweet laughs, warm hugs, and the cutest Valentine ever.
+          </p>
+          <p class="note-signed">Forever your biggest fan</p>
+          <button class="btn yes" id="resetBtn">Replay the magic</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
