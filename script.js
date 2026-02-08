@@ -4,6 +4,25 @@ const buttonZone = document.getElementById("buttonZone");
 const loveNote = document.getElementById("loveNote");
 const resetBtn = document.getElementById("resetBtn");
 
+const launchConfetti = () => {
+  const confetti = document.createElement("div");
+  confetti.className = "confetti";
+
+  for (let i = 0; i < 360; i += 1) {
+    const piece = document.createElement("div");
+    piece.className = "confetti-piece";
+    piece.style.left = `${Math.random() * 100}%`;
+    piece.style.top = `${-30 - Math.random() * 20}vh`;
+    piece.style.animationDelay = `${Math.random() * 0.6}s`;
+    piece.style.opacity = `${0.7 + Math.random() * 0.3}`;
+    piece.style.transform = `translateY(-25vh) scale(${0.8 + Math.random() * 0.9}) rotate(45deg)`;
+    confetti.appendChild(piece);
+  }
+
+  document.body.appendChild(confetti);
+  setTimeout(() => confetti.remove(), 3000);
+};
+
 const moveNoButton = () => {
   const zoneRect = buttonZone.getBoundingClientRect();
   const btnRect = noBtn.getBoundingClientRect();
@@ -21,6 +40,7 @@ const moveNoButton = () => {
 const showNote = () => {
   loveNote.classList.add("show");
   loveNote.setAttribute("aria-hidden", "false");
+  launchConfetti();
 };
 
 const hideNote = () => {
